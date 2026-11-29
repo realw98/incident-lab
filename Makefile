@@ -11,7 +11,7 @@ lint:
 check: lint test
 up:
 	mkdir -p var
-	docker compose up --build --wait
+	LOCAL_UID=$$(id -u) LOCAL_GID=$$(id -g) docker compose up --build --wait
 down:
 	docker compose down
 traffic:
