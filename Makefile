@@ -20,4 +20,4 @@ events:
 	docker compose exec -T app node scripts/events.ts
 reset:
 	docker compose down
-	LOCAL_UID=$$(id -u) LOCAL_GID=$$(id -g) docker compose run --rm --no-deps app node scripts/reset.ts
+	docker compose run --rm --no-deps app node scripts/reset.ts
